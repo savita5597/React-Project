@@ -1,0 +1,85 @@
+.app {
+  margin-top: 30px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  width: 200px;
+}
+
+button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: white;
+  color: #0072ff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0072ff;
+  color: white;
+}
+
+.weather-box {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.2);
+  display: inline-block;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.forecast {
+  margin-top: 40px;
+}
+
+.forecast-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.forecast-card {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  border-radius: 12px;
+  width: 120px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.error {
+  color: #ffcccb;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.loading {
+  margin-top: 20px;
+  font-weight: bold;
+  animation: blink 1s linear infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+
+
+
+
+
+
